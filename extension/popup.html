@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Meeting AI</title>
+    <link rel="stylesheet" href="panel.css">
+</head>
+
+<body>
+    <div id="container">
+        <h3>✨ Meeting AI</h3>
+
+        <div id="controls">
+            <button id="record-btn" class="action-btn start">
+                <span>🎙️</span> Start Recording
+            </button>
+            <button id="stop-btn" class="action-btn stop" disabled>
+                <span>⏹️</span> Stop & Summarize
+            </button>
+        </div>
+
+        <hr>
+
+        <div id="dynamic-content">
+            <div id="status-view">
+                <p id="status-text">Ready to capture audio.</p>
+                <p id="chunk-info"></p>
+
+                <div id="summary-section" style="display: none;">
+                    <h4>✅ Session Summary</h4>
+                    <div id="final-summary-output"></div>
+                    <button id="view-chat-btn" class="action-btn start">
+                        <span>💬</span> Start Chatting
+                    </button>
+                </div>
+            </div>
+
+            <div id="chat-view" style="display: none;">
+                <h4>💬 AI Assistant</h4>
+                <div id="chat-history">
+                    <!-- Chat messages will appear here -->
+                </div>
+                <div id="chat-input-area">
+                    <input type="text" id="chat-input" placeholder="Ask about the meeting...">
+                    <button id="send-chat-btn">➤</button>
+                </div>
+                <button id="view-status-btn">
+                    ← Back to Summary
+                </button>
+            </div>
+        </div>
+    </div>
+    <script src="popup.js"></script>
+</body>
+
+</html>
